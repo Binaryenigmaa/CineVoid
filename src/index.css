@@ -26,13 +26,56 @@
   }
 
   h1 {
-    @apply text-white text-5xl max-w-4xl sm:text-[64px] sm:leading-[76px] leading-tight mx-auto text-center;
+    @apply text-white text-3xl max-w-3xl sm:text-[64px] sm:leading-[76px] leading-tight mx-auto text-center mt-[-3.5rem];
+  }
+
+  h2 {
+    @apply text-2xl font-bold text-white sm:text-3xl;
+  }
+
+  header {
+    @apply flex-centered;
   }
 }
 
 @layer components {
+  .pattern {
+    @apply min-h-screen w-full bg-hero absolute z-0 bg-center bg-cover;
+  }
+  .main-container {
+    @apply min-h-screen w-full relative flex flex-col justify-center items-center lg:pt-6 p-2;
+  }
+  .images-hero {
+    @apply flex-centered;
+  }
+  .trending {
+    @apply bg-white;
+  }
+  .Movie-Card {
+    @apply bg-dark-100 p-[1.2rem] pb-2 text-white rounded-2xl shadow-inner shadow-light-100/10;
+  }
+  .popular {
+    @apply grid xs:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 place-items-center mt-6;
+  }
+
+  .trending-container {
+    @apply flex gap-4 overflow-x-auto hide-scrollbar py-4 px-2;
+  }
 }
 
 @utility text-gradient {
   @apply bg-linear-to-r from-[#D6C7FF] to-[#AB8BFF] bg-clip-text text-transparent;
+}
+
+@utility flex-centered {
+  @apply flex flex-col justify-center items-center;
+}
+
+@utility hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
