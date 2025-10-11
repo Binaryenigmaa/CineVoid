@@ -78,10 +78,10 @@ const App = () => {
   }, []);
 
   useEffect(() => {
-    if (moviesList.length > 0 && popularSectionRef?.current) {
+    if (debQuery.length > 0 && popularSectionRef?.current) {
       popularSectionRef.current.scrollIntoView({ behavior: "smooth" });
     }
-  }, [moviesList]);
+  }, [debQuery]);
 
   return (
     <main>
